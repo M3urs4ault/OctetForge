@@ -1,7 +1,12 @@
 [project]
-name = "netslice"
+name = "octetforge"
 version = "0.1.0"
-description = "Add your description here"
+description = "OctetForge is a Python command-line calculator that shows the network, broadcast address, subnet mask, usable address range, and host count for IPv4 prefixes /1 through /30."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
