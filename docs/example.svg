@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="412" viewBox="0 0 800 412">
+<title>OctetForge sample run for 192.168.10.70/26</title>
+<rect width="800" height="412" rx="14" fill="#10151c"/>
+<g font-family="Consolas, monospace" font-size="18" xml:space="preserve">
+<text x="32" y="40" fill="#96a7bd"><tspan fill="#6ee7be">&gt; </tspan>uv run python main.py</text>
+<text x="32" y="77" fill="#53677f">================================================</text>
+<text x="32" y="104" fill="#6ee7be">      OctetForge | IPv4 Subnet Calculator       </text>
+<text x="32" y="131" fill="#53677f">================================================</text>
+<text x="32" y="158" fill="#ecf2f9">IPv4 address/prefix (e.g. 192.168.10.70/26): <tspan fill="#6ee7be">192.168.10.70/26</tspan></text>
+<text x="32" y="185" fill="#53677f">------------------------------------------------</text>
+<text x="32" y="212" fill="#ecf2f9"><tspan fill="#a2b7d3">Network:       </tspan>192.168.10.64</text>
+<text x="32" y="239" fill="#ecf2f9"><tspan fill="#a2b7d3">Broadcast:     </tspan>192.168.10.127</text>
+<text x="32" y="266" fill="#ecf2f9"><tspan fill="#a2b7d3">Subnet mask:   </tspan>255.255.255.192</text>
+<text x="32" y="293" fill="#ecf2f9"><tspan fill="#a2b7d3">First usable:  </tspan>192.168.10.65</text>
+<text x="32" y="320" fill="#ecf2f9"><tspan fill="#a2b7d3">Last usable:   </tspan>192.168.10.126</text>
+<text x="32" y="347" fill="#ecf2f9"><tspan fill="#a2b7d3">Usable hosts:  </tspan>62</text>
+<text x="32" y="374" fill="#53677f">------------------------------------------------</text>
+</g></svg>
